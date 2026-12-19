@@ -1,0 +1,19 @@
+# Copy this file to business.toml and fill in your details. business.toml is never committed.
+name = "Your Name"
+email = "you@example.com"
+phone = ""
+website = ""
+address = ""
+currency = "CAD"
+terms_days = 14          # invoices are due this many days after they are issued
+accent = "#1FB985"       # the colour of the bar across the top
+
+# How clients should pay you. Line breaks are kept.
+payment = """Interac e-Transfer to you@example.com
+Please put the invoice number in the message."""
+
+# Only fill this in if you are registered to collect sales tax (for example GST/HST in Canada).
+# [tax]
+# name = "HST"
+# rate = 13
+# number = "123456789 RT0001"

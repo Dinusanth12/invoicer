@@ -1,0 +1,7 @@
+# Copy this file to clients.toml. One block per client; the name in brackets is what you type.
+[acme]
+name = "Acme Bookkeeping"
+contact = "Jordan Lee"
+email = "jordan@acme.example"
+address = "100 King St W, Toronto, ON"
+# terms_days = 30        # overrides business.toml for this client

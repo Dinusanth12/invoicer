@@ -1,0 +1,6 @@
+# Your details, your clients and your invoices stay on your computer.
+business.toml
+clients.toml
+invoices/
+__pycache__/
+.pytest_cache/
