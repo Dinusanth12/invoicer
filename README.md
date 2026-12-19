@@ -1,6 +1,6 @@
 # invoicer
 
-[![tests](https://github.com/Dinusanth12/invoicer/actions/workflows/tests.yml/badge.svg)](https://github.com/Dinusanth12/invoicer/actions/workflows/tests.yml)
+[![ci](https://github.com/Dinusanth12/invoicer/actions/workflows/ci.yml/badge.svg)](https://github.com/Dinusanth12/invoicer/actions/workflows/ci.yml)
 
 Freelance invoices in one command. It makes a clean, print-ready invoice (and a PDF if you have Edge or Chrome), numbers it for you, keeps a ledger of what you have billed, and tells you who still owes you and what you earned each year.
 
